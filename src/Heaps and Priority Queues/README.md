@@ -10,7 +10,7 @@
 ![Question](images/img.png)
 ![img_4.png](images/img_4.png)
 ### o/p:
-![img_3.png](images/img_3.png)
-![img_2.png](images/img_2.png)
+- enqueue all elements in any order. On dequeue, we should receive elements sorted in descending order
 
 ### code:
+- [Check test max int heap method](heap.py)
