@@ -2,7 +2,7 @@
 # Heaps and Priority Queues
 
 ## Explanation
-- [Hackerearth](https://www.hackerearth.com/practice/notes/heaps-and-priority-queues/)
+- [Explanation](https://www.hackerearth.com/practice/notes/heaps-and-priority-queues/)
 
 
 ## Max Heap Example
